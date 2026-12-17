@@ -1,11 +1,10 @@
 ## Programs
 
+### Basics
 - `positive_negative_or_zero.c`
-- `print_two_dimensional_array.c`
 - `c_programming_welcome.c`
 - `sum_three_integers.c`
 - `adult_or_minor.c`
-- `print_array_in_reverse.c`
 - `student_introduction.c`
 - `color_from_number.c`
 - `day_from_number.c`
@@ -15,5 +14,16 @@
 - `welcome_message.c`
 - `grade_from_marks.c`
 - `pass_or_fail.c`
+
+### Arrays and Pointers
+- `arrays.c`
+- `array_of_structures.c`
+- `pointers.c`
+- `print_two_dimensional_array.c`
+- `print_array_in_reverse.c`
 - `find_smallest_array_value.c`
 - `sum_array.c`
+
+### Loops and Strings
+- `loops.c` — for, while, and do-while loops
+- `strings.c`
