@@ -19,6 +19,7 @@
 - `arrays.c`
 - `array_of_structures.c`
 - `pointers.c`
+- `double_pointers.c`
 - `print_two_dimensional_array.c`
 - `print_array_in_reverse.c`
 - `find_smallest_array_value.c`
