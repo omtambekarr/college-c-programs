@@ -19,15 +19,15 @@
 - `arrays.c`
 - `array_of_structures.c`
 - `pointers.c`
-- `single_pointer.c` — single pointer example
-- `double_pointer.c` — double pointer example
-- `double_pointers.c` — combined pointer example
-- `pointer_arithmetic_operations.c` — arithmetic using pointer values
+- `single_pointer.c` 
+- `double_pointer.c`
+- `double_pointers.c`
+- `pointer_arithmetic_operations.c`
 - `print_two_dimensional_array.c`
 - `print_array_in_reverse.c`
 - `find_smallest_array_value.c`
 - `sum_array.c`
 
 ### Loops and Strings
-- `loops.c` — for, while, and do-while loops
+- `loops.c`
 - `strings.c`
