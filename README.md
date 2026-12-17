@@ -22,6 +22,7 @@
 - `single_pointer.c` — single pointer example
 - `double_pointer.c` — double pointer example
 - `double_pointers.c` — combined pointer example
+- `pointer_arithmetic_operations.c` — arithmetic using pointer values
 - `print_two_dimensional_array.c`
 - `print_array_in_reverse.c`
 - `find_smallest_array_value.c`
